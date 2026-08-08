@@ -1,0 +1,21 @@
+node_modules/
+package-lock.json
+
+# 生成产物
+video-out/
+*.mp4
+*.mp3
+*.wav
+*.srt
+*.ass
+
+# 调试 / 探针目录
+.probe/
+.research/
+
+# 个人配置（用 oral-video.config.example.json 作为模板）
+oral-video.config.json
+
+# 系统
+.DS_Store
+Thumbs.db

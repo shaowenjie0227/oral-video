@@ -1,0 +1,11 @@
+{
+  "name": "oral-video",
+  "private": true,
+  "type": "module",
+  "description": "口播稿 -> 可发布社交媒体视频 的本地流水线",
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "1.1.0",
+    "msedge-tts": "2.0.7",
+    "puppeteer-core": "25.5.0"
+  }
+}
