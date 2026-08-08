@@ -1,5 +1,4 @@
 node_modules/
-package-lock.json
 
 # 生成产物
 video-out/
